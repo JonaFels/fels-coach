@@ -1095,8 +1095,8 @@ export const translations: Translations = {
     en: "Booking – Discovery Call",
   },
   "contact.directText": {
-    de: "Schreib mir gerne direkt – per E-Mail oder über das Formular. Ich melde mich zeitnah bei dir zurück.",
-    en: "Feel free to write to me directly – by email or via the form. I'll get back to you shortly.",
+    de: "Ruf mich gerne an oder schreib mir – per E-Mail oder über das Formular. Ich melde mich zeitnah bei dir zurück.",
+    en: "Feel free to call me or write to me – by email or via the form. I'll get back to you shortly.",
   },
   "contact.calendarMicrocopy": {
     de: "",

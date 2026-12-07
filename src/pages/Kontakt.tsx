@@ -74,6 +74,12 @@ const Kontakt = () => {
               >
                 jona@fels-coach.de
               </a>
+              <a
+                href="tel:+4916090369443"
+                className="mt-3 block font-serif text-[clamp(1.25rem,4.5vw,2rem)] text-foreground hover:text-primary transition-colors no-underline-effect"
+              >
+                0160 90369443
+              </a>
             </div>
 
             <div className="mt-12 md:mt-16">

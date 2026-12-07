@@ -1,4 +1,4 @@
-import { MapPin, Train, Video } from "lucide-react";
+import { MapPin, Phone, Train, Video } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import praxisAufstellung from "@/assets/praxis-aufstellung.webp";
 
@@ -27,6 +27,12 @@ export const PraxisLocal = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-secondary shrink-0 mt-1" aria-hidden="true" />
                 <span>Karlstraße 51, 79104 Freiburg im Breisgau</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <Phone className="h-5 w-5 text-secondary shrink-0 mt-1" aria-hidden="true" />
+                <a href="tel:+4916090369443" className="hover:text-primary transition-colors">
+                  0160 90369443
+                </a>
               </li>
               <li className="flex items-start gap-3">
                 <Train className="h-5 w-5 text-secondary shrink-0 mt-1" aria-hidden="true" />
