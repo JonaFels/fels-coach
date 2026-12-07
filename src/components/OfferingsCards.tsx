@@ -18,17 +18,18 @@ export const OfferingsCards = () => {
 
         <div className="card-base p-8 md:p-12">
           <p className="text-lg md:text-xl text-foreground leading-[1.8]">
-            {language === "de" ? "In meinem 1:1 Angebot arbeiten wir mit der " : "In my 1:1 sessions we work with "}
+            {language === "de"
+              ? "In der 1:1-Aufstellung stellen wir dein Thema mit Bodenankern im Raum auf – geschützt, vertraulich und ohne Gruppe. So wird sichtbar, welche Dynamiken aus deiner Herkunftsfamilie gerade mitwirken. Eingebettet ist das immer in ein ruhiges Gespräch: Wir sortieren, was gerade zu viel ist, und finden gemeinsam einen nächsten Schritt, der sich stimmig anfühlt – in Freiburg oder online, auf Deutsch oder Englisch."
+              : "In a 1:1 constellation we set up your topic with floor anchors in the room – safely, confidentially and without a group. This makes visible which dynamics from your family of origin are currently at work. It is always embedded in a calm conversation: we sort out what feels like too much right now and find a next step that feels right for you – in Freiburg or online, in English or German."}
+          </p>
+          <p className="mt-6">
             <Link
               to={localize("/systemische-familienaufstellung-freiburg")}
               onClick={() => trackCTAClick("offering_aufstellung", "homepage_offerings", "link")}
               className="font-medium text-secondary underline underline-offset-4 decoration-1 hover:decoration-2"
             >
-              {language === "de" ? "Familienaufstellung Freiburg" : "family constellation in Freiburg"}
+              {language === "de" ? "Wie eine Familienaufstellung im Einzelsetting abläuft →" : "How a 1:1 family constellation works →"}
             </Link>
-            {language === "de"
-              ? ". Mit Bodenankern im Raum machen wir unbewusste Dynamiken deiner Herkunftsfamilie sichtbar – geschützt, vertraulich und ohne Gruppe. Eingebettet ist die Aufstellung immer in ein ruhiges Gespräch: Wir ordnen, was gerade viel ist, und schauen gemeinsam, welcher Schritt für dich stimmig ist – in Freiburg oder online, auf Deutsch oder Englisch."
-              : ". Using floor anchors in the room, we make unconscious dynamics of your family of origin visible – safely, confidentially and without a group. The constellation is always embedded in a calm conversation: we sort out what feels like too much right now and explore together which next step feels right for you – in Freiburg or online, in English or German."}
           </p>
         </div>
 

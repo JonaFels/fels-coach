@@ -7,16 +7,16 @@ export const CoachingPainPoints = () => {
 
   const painPoints = isDe
     ? [
-        "Beruflicher Neuorientierung und anhaltender Unzufriedenheit im Job.",
-        "Wiederkehrenden, toxischen Beziehungs- und Konfliktmustern.",
-        "Innerer Unruhe, Dauerstress und dem Gefühl, festzustecken.",
-        "Schwierigen Entscheidungsfindungen an Lebenskreuzungen.",
+        "… der Job nicht mehr passt, aber unklar ist, was stattdessen kommen soll.",
+        "… sich in Beziehungen dieselben Konflikte immer wiederholen.",
+        "… innen ständig Unruhe ist und das Gefühl, festzustecken.",
+        "… eine große Entscheidung ansteht und du nicht weißt, wohin.",
       ]
     : [
-        "Professional reorientation and persistent dissatisfaction at work.",
-        "Recurring toxic relationship and conflict patterns.",
-        "Inner restlessness, chronic stress, and the feeling of being stuck.",
-        "Difficult decision-making at life's crossroads.",
+        "… your job no longer fits, but it's unclear what should come instead.",
+        "… the same conflicts keep repeating in your relationships.",
+        "… there's constant restlessness inside and a feeling of being stuck.",
+        "… a big decision is due and you don't know which way to go.",
       ];
 
   return (
@@ -29,8 +29,8 @@ export const CoachingPainPoints = () => {
         </h2>
         <p className="text-muted-foreground text-lg leading-[1.9] text-center mb-12 max-w-2xl mx-auto">
           {isDe
-            ? "Oft drehen wir uns im Kreis und finden allein nicht den Ausgang. Eine systemische Begleitung im 1:1 Setting hilft dir besonders bei:"
-            : "We often go in circles and can't find the way out alone. Systemic guidance in a 1:1 setting especially helps with:"}
+            ? "Kennst du das? Du denkst und denkst – und drehst dich trotzdem im Kreis. Oft kommen Menschen zu mir, wenn …"
+            : "Does this sound familiar? You think and think – and still go round in circles. People often come to me when …"}
         </p>
 
         <ul className="grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto" role="list">

@@ -91,8 +91,8 @@ export const translations: Translations = {
     en: "“Unclear, overwhelmed, without direction.”",
   },
   "hero.subtitle": {
-    de: "In meiner Aufstellungspraxis in Freiburg begleite ich dich – vor Ort oder online – im 1:1 Setting dabei, das Chaos im Kopf zu sortieren und alte Familienmuster sichtbar zu machen. Wir starten mit einem kostenlosen Orientierungsgespräch per Telefon oder Video.",
-    en: "In my practice in Freiburg – or online – I support you one-on-one in sorting out the chaos in your head and making old family patterns visible. Sessions are available in English or German. We start with a free discovery call by phone or video.",
+    de: "Für Menschen in Umbruchphasen, die viel nachdenken – und trotzdem nicht weiterkommen. In meiner Praxis in Freiburg oder online machen wir mit Bodenankern sichtbar, welche Familienmuster dahinterstecken. Wir starten mit einem kostenlosen Orientierungsgespräch per Telefon oder Video.",
+    en: "For people in times of change who think a lot – and still feel stuck. In my practice in Freiburg or online, we use floor anchors to make visible which family patterns lie behind it. Sessions in English or German. We start with a free discovery call by phone or video.",
   },
   "hero.cta": {
     de: "Kostenloses Orientierungsgespräch vereinbaren",
@@ -843,12 +843,12 @@ export const translations: Translations = {
     en: "From inner storm to your own rock",
   },
   "aboutPreview.text1": {
-    de: "Ich habe viel Unklarheit und orientierungslose Zeiten durchlebt. Und damals schon entschieden, „so kann es nicht weiter gehen“. Schon früh mit sechzehn Jahren zufällig über Familienstellen gestolpert und es seitdem als meinen Weg daraus genutzt.",
+    de: "Ich kenne Unklarheit und orientierungslose Zeiten aus eigener Erfahrung. Irgendwann war für mich klar: So kann es nicht weitergehen. Mit sechzehn bin ich eher zufällig über das Familienstellen gestolpert – und seitdem ist es mein Weg da heraus.",
     en: "I went through a lot of confusion and times without direction – and even back then I decided: “It can’t go on like this.” At sixteen I stumbled across family constellation by chance, and it has been my way out ever since.",
   },
   "aboutPreview.text2": {
-    de: "Durch Familienstellen habe ich erkannt, woher meine Verwirrungen kamen. Dass all die Prägungen durch mein Familiensystem der Ursprung dafür sind und nicht ich einfach defekt bin.",
-    en: "Through family constellation I recognised where my confusion came from: it was rooted in the imprints of my family system – not in me being somehow broken.",
+    de: "Durch das Familienstellen habe ich verstanden, woher meine Verwirrung kam: aus den Prägungen meines Familiensystems – und nicht daher, dass mit mir etwas nicht stimmt. Heute begleite ich andere auf genau diesem Weg.",
+    en: "Through family constellation I understood where my confusion came from: the imprints of my family system – not something being wrong with me. Today I accompany others on exactly this path.",
   },
 
   "aboutPreview.cta": {
