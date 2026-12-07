@@ -29,7 +29,7 @@ const pageMeta: Record<string, Record<string, { title: string; description: stri
     en: { title: "Family Constellation in Freiburg – in English | Jona Fels", description: "Family constellation in Freiburg in a 1:1 setting – in English or German, in person or online. 90 min for €110. Book your free 20-minute discovery call." },
   },
   "/ablauf-preise": {
-    de: { title: "Ablauf & Preise | Systemische Aufstellungen Freiburg", description: "Kostenloses Orientierungsgespräch (Telefon/Video), Systemische 1:1 Aufstellung 110 € (90 Min.) – vor Ort in Freiburg oder online. Jona Fels." },
+    de: { title: "Ablauf & Preise – Familienaufstellung Freiburg (1:1) | Jona Fels", description: "Kostenloses Orientierungsgespräch (Telefon/Video), Systemische 1:1 Aufstellung 110 € (90 Min.) – vor Ort in Freiburg oder online. Jona Fels." },
     en: { title: "Process & Pricing | Family Constellation Freiburg", description: "Free 20-minute discovery call, then a 90-minute 1:1 constellation for €110 – in Freiburg or online, in English or German." },
   },
   "/systemische-familienaufstellung-freiburg": {
@@ -45,11 +45,11 @@ const pageMeta: Record<string, Record<string, { title: string; description: stri
     en: { title: "About Jona Fels – Family Constellation Facilitator, Freiburg", description: "Get to know Jona Fels, family constellation facilitator in Freiburg: how I found my way out of old family patterns – and how I support you, in English or German." },
   },
   "/kontakt": {
-    de: { title: "Kontakt – Systemische Aufstellungen Freiburg | Jona Fels", description: "Kontaktiere Jona Fels in Freiburg für ein kostenloses Orientierungsgespräch zur systemischen Aufstellungsarbeit oder Familienaufstellung. Per Telefon oder E-Mail." },
+    de: { title: "Kontakt – Familienaufstellung Freiburg | Jona Fels", description: "Kontaktiere Jona Fels in Freiburg für ein kostenloses Orientierungsgespräch zur systemischen Aufstellungsarbeit oder Familienaufstellung. Per Telefon oder E-Mail." },
     en: { title: "Contact – Family Constellation Freiburg | Jona Fels", description: "Get in touch with Jona Fels in Freiburg for a free 20-minute discovery call about family constellation – by phone or video, in English or German." },
   },
   "/blog": {
-    de: { title: "Blog – Systemische Aufstellungen & Aufstellung Freiburg | Jona Fels", description: "Artikel und Insights rund um Familienaufstellungen, systemische Prozessarbeit und persönliche Entwicklung – aus der Praxis in Freiburg." },
+    de: { title: "Blog – Familienaufstellung & Familienmuster | Jona Fels", description: "Artikel und Insights rund um Familienaufstellungen, systemische Prozessarbeit und persönliche Entwicklung – aus der Praxis in Freiburg." },
     en: { title: "Blog – Family Constellation & Systemic Work | Jona Fels", description: "Articles on family constellation, systemic work and personal growth – from my practice in Freiburg." },
   },
   "/datenschutz": {

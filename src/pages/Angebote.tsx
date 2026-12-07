@@ -11,7 +11,7 @@ import { trackCTAClick } from "@/lib/tracking";
 import { PraxisHeroBanner } from "@/components/PraxisHeroBanner";
 
 const Angebote = () => {
-  const { t, language } = useLanguage();
+  const { t, language, localize } = useLanguage();
   const { hash } = useLocation();
 
   useLayoutEffect(() => {
@@ -147,11 +147,23 @@ const Angebote = () => {
             <ul className="space-y-4 text-muted-foreground leading-relaxed">
               <li>
                 <span className="font-medium text-foreground">{language === "de" ? "Ort:" : "Location:"}</span>{" "}
-                {t("offerings.rahmen.location")}
+                {t("offerings.rahmen.location")}{" "}
+                <a
+                  href={localize("/familienaufstellung-online")}
+                  className="text-secondary underline underline-offset-4 decoration-1 hover:decoration-2"
+                >
+                  {language === "de" ? "So läuft die Online-Aufstellung ab" : "How the online constellation works"}
+                </a>
               </li>
               <li>
                 <span className="font-medium text-foreground">{language === "de" ? "Zeiten:" : "Times:"}</span>{" "}
                 {t("offerings.rahmen.times")}
+              </li>
+              <li>
+                <span className="font-medium text-foreground">{language === "de" ? "Absage:" : "Cancellation:"}</span>{" "}
+                {language === "de"
+                  ? "Absagen oder Verschieben ist bis 48 Stunden vor dem Termin kostenlos."
+                  : "Cancelling or rescheduling is free of charge up to 48 hours before the appointment."}
               </li>
             </ul>
           </div>

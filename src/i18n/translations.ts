@@ -731,8 +731,8 @@ export const translations: Translations = {
     en: "In the constellations, I was able to experience how freeing it is when it becomes visible what truly belongs to me – and what doesn't. I could give old burdens back and begin a lighter life. Today I stand in my own life – with clear boundaries, inner calm and a solid rock inside me where old dynamics can simply bounce off.",
   },
   "about.guidance3": {
-    de: "Wir alle haben die Wahl: Du kannst entscheiden, ob du alte Familienmuster löst – oder ob dein Leben weiter so verläuft, wie es dein Umfeld dir vorgegeben hat. Ich habe mich für den Weg nach innen entschieden.",
-    en: "We all have a choice: You can decide whether to release old family patterns – or whether your life continues to unfold the way your surroundings have shaped it. I chose the path inward.",
+    de: "Ich glaube, wir haben eine Wahl: alte Familienmuster weiter mitzutragen – oder anzuschauen, was davon wirklich zu uns gehört. Ich habe mich für den Weg nach innen entschieden.",
+    en: "I believe we have a choice: to keep carrying old family patterns – or to look at what really belongs to us. I chose the path inward.",
   },
   "about.core.title": {
     de: "Meine Aufgabe heute",
@@ -743,8 +743,8 @@ export const translations: Translations = {
     en: "Today, I create spaces where people can recognize what truly belongs to them – and what they carry from their family system without ever having asked for it. This is the ground on which you can find your way back to yourself.",
   },
   "about.core2": {
-    de: "Gemeinsam schauen wir hin, was dich heute klein hält oder verstrickt – damit du Frieden mit deiner Vergangenheit schließen, gesunde Grenzen entwickeln und nachhaltig Gelassenheit finden kannst.",
-    en: "Together, we look at what is holding you small or entangled today – so that you can make peace with your past, develop healthy boundaries and find lasting serenity.",
+    de: "Gemeinsam schauen wir hin, was dich heute klein hält oder verstrickt. Oft wird es dann leichter, Frieden mit der eigenen Geschichte zu schließen, gesunde Grenzen zu setzen und gelassener zu werden.",
+    en: "Together, we look at what is holding you small or entangled today. Often it then becomes easier to make peace with your own story, set healthy boundaries and become calmer.",
   },
   "about.cv.title": {
     de: "Lebenslauf",
