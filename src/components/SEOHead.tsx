@@ -36,6 +36,10 @@ const pageMeta: Record<string, Record<string, { title: string; description: stri
     de: { title: "Familienaufstellung im Einzelsetting: Ablauf & Methode | Jona Fels", description: "Wie läuft eine Familienaufstellung im Einzelsetting ab? Bodenanker statt Stellvertreter, vertraulich und ohne Gruppe – Methode und Ablauf in Freiburg erklärt." },
     en: { title: "Family Constellation 1:1: Process & Method | Jona Fels", description: "How does a 1:1 family constellation work? Floor anchors instead of stand-ins, confidential and without a group – sessions in English in Freiburg or online." },
   },
+  "/familienaufstellung-online": {
+    de: { title: "Familienaufstellung online im Einzelsetting | Jona Fels", description: "Familienaufstellung online per Video – mit Bodenankern bei dir zu Hause, ohne Gruppe. 90 Min. für 110 €, deutschlandweit, auf Deutsch oder Englisch. Kostenloses Orientierungsgespräch." },
+    en: { title: "Online Family Constellation 1:1 via Video | Jona Fels", description: "Online family constellation via video – with floor anchors in your own home, no group needed. 90 min for €110, in English or German, from anywhere. Free discovery call." },
+  },
   "/ueber-mich": {
     de: { title: "Über mich – Jona Fels, Systemischer Aufsteller Freiburg", description: "Lerne Jona Fels kennen: Dein systemischer Aufsteller in Freiburg. Erfahre, wie ich meine eigenen Muster durchbrach – und dich durch deine Unklarheit begleite." },
     en: { title: "About Jona Fels – Family Constellation Facilitator, Freiburg", description: "Get to know Jona Fels, family constellation facilitator in Freiburg: how I found my way out of old family patterns – and how I support you, in English or German." },

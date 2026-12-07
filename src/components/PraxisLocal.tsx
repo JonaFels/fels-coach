@@ -44,11 +44,14 @@ export const PraxisLocal = () => {
               </li>
               <li className="flex items-start gap-3">
                 <Video className="h-5 w-5 text-secondary shrink-0 mt-1" aria-hidden="true" />
-                <span>
+                <a
+                  href={isDe ? "/familienaufstellung-online" : "/en/online-family-constellation"}
+                  className="underline underline-offset-4 decoration-1 hover:text-primary transition-colors"
+                >
                   {isDe
-                    ? "Alternativ: Sitzungen online per Video – deutschlandweit"
-                    : "Alternatively: sessions online via video"}
-                </span>
+                    ? "Alternativ: Familienaufstellung online per Video – deutschlandweit"
+                    : "Alternatively: online family constellation via video"}
+                </a>
               </li>
             </ul>
           </div>

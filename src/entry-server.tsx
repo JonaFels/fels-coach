@@ -19,6 +19,7 @@ const germanRoutes: Omit<PrerenderRoute, "language">[] = [
   { path: "/", sitemap: true, priority: "1.0", changefreq: "weekly" },
   { path: "/ablauf-preise", sitemap: true, priority: "0.9", changefreq: "monthly" },
   { path: "/systemische-familienaufstellung-freiburg", sitemap: true, priority: "0.9", changefreq: "monthly" },
+  { path: "/familienaufstellung-online", sitemap: true, priority: "0.9", changefreq: "monthly" },
   { path: "/ueber-mich", sitemap: true, priority: "0.7", changefreq: "monthly" },
   { path: "/kontakt", sitemap: true, priority: "0.7", changefreq: "monthly" },
   { path: "/blog", sitemap: true, priority: "0.7", changefreq: "weekly" },

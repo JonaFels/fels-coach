@@ -15,6 +15,7 @@ export const ROUTE_PAIRS: Record<string, string> = {
   "/": "/en",
   "/ablauf-preise": "/en/process-pricing",
   "/systemische-familienaufstellung-freiburg": "/en/family-constellation-freiburg",
+  "/familienaufstellung-online": "/en/online-family-constellation",
   "/ueber-mich": "/en/about",
   "/kontakt": "/en/contact",
   "/blog": "/en/blog",

@@ -14,6 +14,7 @@ import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import Angebote from "./pages/Angebote";
 import Familienaufstellung from "./pages/Familienaufstellung";
+import FamilienaufstellungOnline from "./pages/FamilienaufstellungOnline";
 
 import Kontakt from "./pages/Kontakt";
 import UeberMich from "./pages/UeberMich";
@@ -51,6 +52,7 @@ export const AppRoutes = () => (
               {/* Englische Seiten (Zuordnung in src/lib/i18nRoutes.ts) */}
               <Route path="/en/process-pricing" element={<Angebote />} />
               <Route path="/en/family-constellation-freiburg" element={<Familienaufstellung />} />
+              <Route path="/en/online-family-constellation" element={<FamilienaufstellungOnline />} />
               <Route path="/en/about" element={<UeberMich />} />
               <Route path="/en/contact" element={<Kontakt />} />
               <Route path="/en/blog" element={<Blog />} />
@@ -62,6 +64,7 @@ export const AppRoutes = () => (
               <Route path="/angebote" element={<Navigate to="/ablauf-preise" replace />} />
               <Route path="/systemische-familienaufstellung-freiburg" element={<Familienaufstellung />} />
               <Route path="/systemische-beratung-freiburg" element={<Navigate to="/systemische-familienaufstellung-freiburg" replace />} />
+              <Route path="/familienaufstellung-online" element={<FamilienaufstellungOnline />} />
               <Route path="/kontakt" element={<Kontakt />} />
               <Route path="/ueber-mich" element={<UeberMich />} />
               <Route path="/datenschutz" element={<Datenschutz />} />

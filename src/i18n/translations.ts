@@ -26,6 +26,10 @@ export const translations: Translations = {
     de: "Familienaufstellung",
     en: "Family Constellation",
   },
+  "nav.online": {
+    de: "Online",
+    en: "Online",
+  },
   "nav.ebook": {
     de: "Impulse",
     en: "Impulses",

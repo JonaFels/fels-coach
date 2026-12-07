@@ -11,6 +11,7 @@ import logoIcon from "@/assets/coaching-logo-new.webp";
 const NAV_ITEMS = [
   
   { key: "nav.familienaufstellung", href: "/systemische-familienaufstellung-freiburg" },
+  { key: "nav.online", href: "/familienaufstellung-online" },
   { key: "nav.ueber", href: "/ueber-mich" },
   { key: "nav.angebote", href: "/ablauf-preise" },
   { key: "nav.blog", href: "/blog" },
