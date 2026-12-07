@@ -95,7 +95,7 @@ export const Footer = () => {
               {t("legal.notTherapy")}
             </p>
             <p className="text-center text-xs text-muted-foreground tracking-wide leading-relaxed">
-              © {currentYear} Jona Fels – {language === "de" ? "Systemische Aufstellungen, Freiburg" : "Systemic Constellations, Freiburg"}. {t("footer.rights")}
+              © {currentYear} Jona Fels – {language === "de" ? "Familienaufstellung Freiburg" : "Family Constellation Freiburg"}. {t("footer.rights")}
             </p>
           </div>
 

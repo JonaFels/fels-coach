@@ -13,9 +13,10 @@ export const JsonLd = () => {
         {
           "@type": ["ProfessionalService", "LocalBusiness"],
           "@id": "https://fels-coach.de/#service",
-          name: "Systemische Aufstellungen in Freiburg – Jona Fels",
+          name: "Jona Fels – Familienaufstellung Freiburg",
           alternateName: [
-            "Jona Fels – Familienaufstellung Freiburg",
+            "Jona Fels – Systemische Aufstellungen",
+            "Systemische Aufstellungen in Freiburg – Jona Fels",
             "Jona Fels – Systemischer Aufsteller Freiburg",
             "Familienstellen Freiburg – Jona Fels",
             "Familienaufstellung Einzelsitzung Freiburg",
@@ -43,7 +44,7 @@ export const JsonLd = () => {
           logo: "https://fels-coach.de/logo.png",
           priceRange: "110 €",
           currenciesAccepted: "EUR",
-          paymentAccepted: "Cash, Bank Transfer",
+          paymentAccepted: "Credit Card, Debit Card, Bank Transfer",
           openingHoursSpecification: [
             {
               "@type": "OpeningHoursSpecification",
