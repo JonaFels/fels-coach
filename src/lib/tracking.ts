@@ -78,8 +78,10 @@ export const loadGA4 = (): void => {
   script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
   document.head.appendChild(script);
 
-  window.gtag = function gtag(...args: unknown[]) {
-    window.dataLayer.push(args);
+  window.gtag = function gtag() {
+    // gtag.js verarbeitet nur Arguments-Objekte, keine Arrays
+    // eslint-disable-next-line prefer-rest-params
+    window.dataLayer.push(arguments);
   };
 
   window.gtag("js", new Date());
@@ -106,8 +108,10 @@ export const updateConsent = (granted: boolean): void => {
 
 export const setDefaultConsent = (): void => {
   initDataLayer();
-  window.gtag = function gtag(...args: unknown[]) {
-    window.dataLayer.push(args);
+  window.gtag = function gtag() {
+    // gtag.js verarbeitet nur Arguments-Objekte, keine Arrays
+    // eslint-disable-next-line prefer-rest-params
+    window.dataLayer.push(arguments);
   };
   window.gtag("consent", "default", {
     analytics_storage: "denied",
